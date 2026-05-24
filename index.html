@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Рейтинг Фильмов</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="JavaScript/data.js"></script>
+    <script src="JavaScript/table.js"></script>
+    <script src="JavaScript/filter.js"></script>
+    <script src="JavaScript/sort.js"></script>
+    <script src="JavaScript/chart.js"></script>
+    <script src="JavaScript/main.js"></script>
+</head>
+<body>
+
+    <h3>Рейтинг фильмов</h3>
+
+    <form id="graphSettings">
+        <legend>Ось X</legend>
+        <select id="axisX">
+            <option value="Жанр">Жанр</option>
+            <option value="Страна">Страна</option>
+            <option value="Год">Год</option>
+        </select>
+
+        <legend>Ось Y</legend>
+        <select id="axisY">
+            <option value="Рейтинг">Рейтинг</option>
+            <option value="Продолжительность">Продолжительность</option>
+            <option value="Год">Год</option>
+        </select>
+
+        <legend>Тип графика</legend>
+        <select id="chartType">
+            <option value="dot">Точечная диаграмма</option>
+            <option value="line">График</option>
+            <option value="bar">Столбчатая диаграмма</option>
+        </select>
+
+        <legend>Агрегация данных</legend>
+        <label><input type="checkbox" id="showMean" checked> Среднее значение (синий)</label><br>
+        <label><input type="checkbox" id="showMax"> Максимальное значение (красный)</label><br>
+
+        <button type="button" id="buildGraph">Построить</button>
+        <span id="graphError" style="color: red;"></span>
+    </form>
+
+    <svg id="graph"></svg>
+
+    <table id="list"></table>    
+</body>
+</html>

@@ -1,0 +1,23 @@
+svg path, line {
+    fill: none;
+    stroke: black;
+    stroke-width: 1px;
+}
+
+table{
+    border: #333 solid;
+    border-collapse: collapse;
+}
+td{
+    border: #333 solid;
+}
+th{
+    border: #333 solid;
+}
+
+
+
+#graphError {
+    margin-left: 10px;
+    font-weight: bold;
+}
